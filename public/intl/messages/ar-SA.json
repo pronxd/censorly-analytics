@@ -38,7 +38,7 @@
   "label.add-step": [
     {
       "type": 0,
-      "value": "إضافة خطوة"
+      "value": "Add step"
     }
   ],
   "label.add-website": [
@@ -75,18 +75,6 @@
     {
       "type": 0,
       "value": "تحليلات"
-    }
-  ],
-  "label.attribution": [
-    {
-      "type": 0,
-      "value": "الإسناد"
-    }
-  ],
-  "label.attribution-description": [
-    {
-      "type": 0,
-      "value": "شاهد كيف يتفاعل المستخدمون مع حملاتك التسويقية وما الذي يحفز التحويلات."
     }
   ],
   "label.average": [
@@ -134,7 +122,7 @@
   "label.cancel": [
     {
       "type": 0,
-      "value": "إلغاء"
+      "value": "ألغِ"
     }
   ],
   "label.change-password": [
@@ -164,7 +152,7 @@
   "label.compare": [
     {
       "type": 0,
-      "value": "المقارنة"
+      "value": "Compare"
     }
   ],
   "label.confirm": [
@@ -182,7 +170,7 @@
   "label.contains": [
     {
       "type": 0,
-      "value": "يحتوي على"
+      "value": "يحتوي"
     }
   ],
   "label.continue": [
@@ -194,7 +182,7 @@
   "label.count": [
     {
       "type": 0,
-      "value": "العدد"
+      "value": "Count"
     }
   ],
   "label.countries": [
@@ -248,7 +236,7 @@
   "label.current": [
     {
       "type": 0,
-      "value": "الحالي"
+      "value": "Current"
     }
   ],
   "label.current-password": [
@@ -266,7 +254,7 @@
   "label.dashboard": [
     {
       "type": 0,
-      "value": "لوحة التحكم"
+      "value": "الشاشة الرئيسية"
     }
   ],
   "label.data": [
@@ -368,7 +356,7 @@
   "label.does-not-contain": [
     {
       "type": 0,
-      "value": "لا يحتوي على"
+      "value": "لا يحتوي"
     }
   ],
   "label.domain": [
@@ -386,7 +374,7 @@
   "label.edit": [
     {
       "type": 0,
-      "value": "تعديل"
+      "value": "عدّل"
     }
   ],
   "label.edit-dashboard": [
@@ -410,13 +398,13 @@
   "label.end-step": [
     {
       "type": 0,
-      "value": "الخطوة الأخيرة"
+      "value": "End Step"
     }
   ],
   "label.entry": [
     {
       "type": 0,
-      "value": "رابط الدخول"
+      "value": "Entry URL"
     }
   ],
   "label.event": [
@@ -440,7 +428,7 @@
   "label.exit": [
     {
       "type": 0,
-      "value": "رابط المغادرة"
+      "value": "Exit URL"
     }
   ],
   "label.false": [
@@ -488,7 +476,7 @@
   "label.first-seen": [
     {
       "type": 0,
-      "value": "أول ظهور"
+      "value": "First seen"
     }
   ],
   "label.funnel": [
@@ -506,19 +494,19 @@
   "label.goal": [
     {
       "type": 0,
-      "value": "الهدف"
+      "value": "Goal"
     }
   ],
   "label.goals": [
     {
       "type": 0,
-      "value": "الأهداف"
+      "value": "Goals"
     }
   ],
   "label.goals-description": [
     {
       "type": 0,
-      "value": "تابع تحقق أهدافك المرتبطة بمشاهدات الصفحات والأحداث."
+      "value": "Track your goals for pageviews and events."
     }
   ],
   "label.greater-than": [
@@ -560,13 +548,13 @@
   "label.is": [
     {
       "type": 0,
-      "value": "يساوي"
+      "value": "هو"
     }
   ],
   "label.is-not": [
     {
       "type": 0,
-      "value": "لا يساوي"
+      "value": "لم"
     }
   ],
   "label.is-not-set": [
@@ -596,13 +584,13 @@
   "label.journey": [
     {
       "type": 0,
-      "value": "رحلة المستخدم"
+      "value": "Journey"
     }
   ],
   "label.journey-description": [
     {
       "type": 0,
-      "value": "تعرّف على كيفية تنقّل المستخدمين داخل موقعك."
+      "value": "Understand how users navigate through your website."
     }
   ],
   "label.language": [
@@ -654,7 +642,7 @@
   "label.last-months": [
     {
       "type": 0,
-      "value": "آخر "
+      "value": "Last "
     },
     {
       "type": 1,
@@ -662,13 +650,13 @@
     },
     {
       "type": 0,
-      "value": " شهر/أشهر"
+      "value": " months"
     }
   ],
   "label.last-seen": [
     {
       "type": 0,
-      "value": "آخر ظهور"
+      "value": "Last seen"
     }
   ],
   "label.leave": [
@@ -716,7 +704,7 @@
   "label.manager": [
     {
       "type": 0,
-      "value": "مدير"
+      "value": "Manager"
     }
   ],
   "label.max": [
@@ -888,13 +876,13 @@
   "label.path": [
     {
       "type": 0,
-      "value": "المسار"
+      "value": "Path"
     }
   ],
   "label.paths": [
     {
       "type": 0,
-      "value": "المسارات"
+      "value": "Paths"
     }
   ],
   "label.powered-by": [
@@ -910,19 +898,19 @@
   "label.previous": [
     {
       "type": 0,
-      "value": "السابق"
+      "value": "Previous"
     }
   ],
   "label.previous-period": [
     {
       "type": 0,
-      "value": "الفترة السابقة"
+      "value": "Previous period"
     }
   ],
   "label.previous-year": [
     {
       "type": 0,
-      "value": "العام السابق"
+      "value": "Previous year"
     }
   ],
   "label.profile": [
@@ -934,13 +922,13 @@
   "label.properties": [
     {
       "type": 0,
-      "value": "الخصائص"
+      "value": "Properties"
     }
   ],
   "label.property": [
     {
       "type": 0,
-      "value": "الخاصية"
+      "value": "Property"
     }
   ],
   "label.queries": [
@@ -1054,19 +1042,19 @@
   "label.revenue": [
     {
       "type": 0,
-      "value": "الإيرادات"
+      "value": "Revenue"
     }
   ],
   "label.revenue-description": [
     {
       "type": 0,
-      "value": "قم بإلقاء نظرة على بيانات إيراداتك وكيفية إنفاق المستخدمين."
+      "value": "Look into your revenue across time."
     }
   ],
   "label.revenue-property": [
     {
       "type": 0,
-      "value": "خاصية الإيرادات"
+      "value": "Revenue Property"
     }
   ],
   "label.role": [
@@ -1126,7 +1114,7 @@
   "label.session": [
     {
       "type": 0,
-      "value": "الزيارة"
+      "value": "Session"
     }
   ],
   "label.sessions": [
@@ -1156,13 +1144,13 @@
   "label.start-step": [
     {
       "type": 0,
-      "value": "الخطوة الأولى"
+      "value": "Start Step"
     }
   ],
   "label.steps": [
     {
       "type": 0,
-      "value": "الخطوات"
+      "value": "Steps"
     }
   ],
   "label.sum": [
@@ -1175,18 +1163,6 @@
     {
       "type": 0,
       "value": "تابلت"
-    }
-  ],
-  "label.tag": [
-    {
-      "type": 0,
-      "value": "الوسم"
-    }
-  ],
-  "label.tags": [
-    {
-      "type": 0,
-      "value": "الوسوم"
     }
   ],
   "label.team": [
@@ -1204,7 +1180,7 @@
   "label.team-manager": [
     {
       "type": 0,
-      "value": "مدير الفريق"
+      "value": "Team manager"
     }
   ],
   "label.team-member": [
@@ -1228,7 +1204,7 @@
   "label.team-view-only": [
     {
       "type": 0,
-      "value": "عرض الفريق فقط"
+      "value": "Team view only"
     }
   ],
   "label.team-websites": [
@@ -1312,13 +1288,13 @@
   "label.transactions": [
     {
       "type": 0,
-      "value": "المعاملات"
+      "value": "Transactions"
     }
   ],
   "label.transfer": [
     {
       "type": 0,
-      "value": "نقل"
+      "value": "Transfer"
     }
   ],
   "label.transfer-website": [
@@ -1354,7 +1330,7 @@
   "label.uniqueCustomers": [
     {
       "type": 0,
-      "value": "العملاء الفريدون"
+      "value": "Unique Customers"
     }
   ],
   "label.unknown": [
@@ -1372,19 +1348,19 @@
   "label.update": [
     {
       "type": 0,
-      "value": "تحديث"
+      "value": "Update"
     }
   ],
   "label.url": [
     {
       "type": 0,
-      "value": "الرابط"
+      "value": "URL"
     }
   ],
   "label.urls": [
     {
       "type": 0,
-      "value": "الروابط"
+      "value": "URLs"
     }
   ],
   "label.user": [
@@ -1396,7 +1372,7 @@
   "label.user-property": [
     {
       "type": 0,
-      "value": "سمات المستخدم"
+      "value": "User Property"
     }
   ],
   "label.username": [
@@ -1420,7 +1396,7 @@
   "label.utm-description": [
     {
       "type": 0,
-      "value": "تابع حملاتك التسويقية باستخدام معلمات UTM."
+      "value": "Track your campaigns through UTM parameters."
     }
   ],
   "label.value": [
@@ -1456,7 +1432,7 @@
   "label.views-per-visit": [
     {
       "type": 0,
-      "value": "مشاهدات لكل زيارة"
+      "value": "Views per visit"
     }
   ],
   "label.visit-duration": [
@@ -1474,7 +1450,7 @@
   "label.visits": [
     {
       "type": 0,
-      "value": "الزيارات"
+      "value": "Visits"
     }
   ],
   "label.website": [
@@ -1558,7 +1534,7 @@
   "message.collected-data": [
     {
       "type": 0,
-      "value": "البيانات المجمعة"
+      "value": "Collected data"
     }
   ],
   "message.confirm-delete": [
@@ -1778,7 +1754,15 @@
   "message.share-url": [
     {
       "type": 0,
-      "value": "إحصائيات موقعك متاحة للجميع على الرابط التالي:"
+      "value": "هذا الرابط الذي تم مشاركته بشكل عام لـ "
+    },
+    {
+      "type": 1,
+      "value": "target"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "message.team-already-member": [

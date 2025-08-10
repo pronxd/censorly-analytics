@@ -1,8 +1,8 @@
 import { useEffect } from 'react';
 import useStore, { setConfig } from '@/store/app';
-import { getConfig, Config } from '@/app/actions/getConfig';
+import { getConfig } from '@/app/actions/getConfig';
 
-export function useConfig(): Config {
+export function useConfig() {
   const { config } = useStore();
 
   async function loadConfig() {

@@ -3,7 +3,7 @@ import { parseRequest, getRequestDateRange, getRequestFilters } from '@/lib/requ
 import { unauthorized, json } from '@/lib/response';
 import { canViewWebsite } from '@/lib/auth';
 import { filterParams, timezoneParam, unitParam } from '@/lib/schema';
-import { getEventStats } from '@/queries';
+import { getEventMetrics } from '@/queries';
 
 export async function GET(
   request: Request,
@@ -32,14 +32,14 @@ export async function GET(
   }
 
   const filters = {
-    ...(await getRequestFilters(query)),
+    ...getRequestFilters(query),
     startDate,
     endDate,
     timezone,
     unit,
   };
 
-  const data = await getEventStats(websiteId, filters);
+  const data = await getEventMetrics(websiteId, filters);
 
   return json(data);
 }

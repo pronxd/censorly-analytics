@@ -14,14 +14,12 @@
   color: var(--primary400);
 }
 
-.header {
-  margin-bottom: 40px;
-}
-
 .title {
+  text-align: center;
   font-weight: bold;
+  margin: 20px 0;
 }
 
-.data {
+.chart {
   min-height: 620px;
 }

@@ -35,7 +35,7 @@ export async function GET(
   const { startDate, endDate, unit } = await getRequestDateRange(query);
 
   const filters = {
-    ...(await getRequestFilters(query)),
+    ...getRequestFilters(query),
     startDate,
     endDate,
     timezone,

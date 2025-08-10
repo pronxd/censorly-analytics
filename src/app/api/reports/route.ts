@@ -103,7 +103,7 @@ export async function POST(request: Request) {
     type,
     name,
     description,
-    parameters: parameters,
+    parameters: JSON.stringify(parameters),
   } as any);
 
   return json(result);

@@ -28,13 +28,13 @@ async function relationalQuery(
 ) {
   const column = FILTER_COLUMNS[type] || type;
   const { rawQuery, parseFilters } = prisma;
-  const { filterQuery, cohortQuery, joinSession, params } = await parseFilters(
+  const { filterQuery, joinSession, params } = await parseFilters(
     websiteId,
     {
       ...filters,
       eventType: column === 'event_name' ? EVENT_TYPE.customEvent : EVENT_TYPE.pageView,
     },
-    { joinSession: SESSION_COLUMNS.includes(type) },
+    { joinSession: SESSION_COLUMNS.includes(type) || column === 'referrer_domain' },
   );
 
   let entryExitQuery = '';
@@ -66,9 +66,8 @@ async function relationalQuery(
   return rawQuery(
     `
     select ${column} x,
-      count(distinct website_event.session_id) as y
+      ${column === 'referrer_domain' ? 'count(distinct website_event.session_id)' : 'count(*)'} as y
     from website_event
-    ${cohortQuery}
     ${joinSession}
     ${entryExitQuery}
     where website_event.website_id = {{websiteId::uuid}}
@@ -94,7 +93,7 @@ async function clickhouseQuery(
 ): Promise<{ x: string; y: number }[]> {
   const column = FILTER_COLUMNS[type] || type;
   const { rawQuery, parseFilters } = clickhouse;
-  const { filterQuery, cohortQuery, params } = await parseFilters(websiteId, {
+  const { filterQuery, params } = await parseFilters(websiteId, {
     ...filters,
     eventType: column === 'event_name' ? EVENT_TYPE.customEvent : EVENT_TYPE.pageView,
   });
@@ -126,9 +125,8 @@ async function clickhouseQuery(
 
     sql = `
     select ${column} x, 
-      uniq(website_event.session_id) as y
+      ${column === 'referrer_domain' ? 'uniq(session_id)' : 'count(*)'} as y
     from website_event
-    ${cohortQuery}
     ${entryExitQuery}
     where website_id = {websiteId:UUID}
       and created_at between {startDate:DateTime64} and {endDate:DateTime64}
@@ -145,29 +143,28 @@ async function clickhouseQuery(
     let columnQuery = `arrayJoin(${column})`;
 
     if (column === 'referrer_domain') {
-      excludeDomain = `and t != ''`;
+      excludeDomain = `and t != hostname and t != ''`;
+      columnQuery = `session_id s, arrayJoin(${column})`;
     }
 
     if (type === 'entry') {
-      columnQuery = `argMinMerge(entry_url)`;
+      columnQuery = `visit_id x, argMinMerge(entry_url)`;
     }
 
     if (type === 'exit') {
-      columnQuery = `argMaxMerge(exit_url)`;
+      columnQuery = `visit_id x, argMaxMerge(exit_url)`;
     }
 
     if (type === 'entry' || type === 'exit') {
-      groupByQuery = 'group by s';
+      groupByQuery = 'group by x';
     }
 
     sql = `
     select g.t as x,
-      uniq(s) as y
+      ${column === 'referrer_domain' ? 'uniq(s)' : 'count(*)'} as y
     from (
-      select session_id s, 
-        ${columnQuery} as t
+      select ${columnQuery} as t
       from website_event_stats_hourly website_event
-      ${cohortQuery}
       where website_id = {websiteId:UUID}
         and created_at between {startDate:DateTime64} and {endDate:DateTime64}
         and event_type = {eventType:UInt32}
